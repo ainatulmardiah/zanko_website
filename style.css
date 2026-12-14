@@ -1,0 +1,71 @@
+		header
+		{
+			background-color: darkblue;
+			padding: 5px;
+			text-align: center;
+			font-size: 30px;
+			color: white;
+		}
+
+		ul 
+		{
+			list-style-type: none;
+			padding: 5px;
+		}
+
+		ul li 
+		{
+			display: inline;
+		}
+
+		a:link
+		{
+			color: yellow;
+			background-color: transparent;
+			text-decoration: none;
+		}
+
+		a:visited
+		{
+			color: darkred;
+			background-color: transparent;
+			text-decoration: none;
+		}
+
+		a:hover, a:active
+		{
+			color: floralwhite;
+			background-color: hotpink;
+			text-decoration: underline;
+		}
+
+		h1
+		{
+			text-align: center;
+			font-family: Georgia;
+			font-size: 50px;
+			text-shadow: 2px 3px 5px red;
+		}
+
+		footer
+		{
+			text-align: center;
+			background-color: black;
+			color: white;
+			font-size: 20px;
+			font-style: italic;
+		}
+
+		h2
+		{
+			text-align: center;
+			color: purple;
+			font-size: 45px;
+			font-family: Verdana;
+			text-shadow: 3px 3px 5px hotpink;
+		}
+
+		p 
+		{
+			font-size: 20px;
+		}
